@@ -49,7 +49,3 @@ registro_presupuesto/
 - Todos los campos de texto son obligatorios. Se permiten nombres repetidos porque distintos artículos pueden compartir un nombre.
 - Las consultas de escritura utilizan parámetros SQL y transacciones.
 - La base de datos es local; no se necesita Docker, Flask ni servicios externos.
-
-## GitHub
-
-Sube `app.py`, `README.md` y `.gitignore`. No subas la base de datos local, que puede contener información privada. No se necesita `requirements.txt`, porque solo se utiliza la biblioteca estándar de Python.
